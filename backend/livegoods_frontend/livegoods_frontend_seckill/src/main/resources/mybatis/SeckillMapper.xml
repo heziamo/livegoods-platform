@@ -2,7 +2,7 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.itbaizhan.seckill.mapper.SeckillMapper">
+<mapper namespace="com.amo.seckill.mapper.SeckillMapper">
     <select id="selectBuytimeById" resultType="java.util.Date">
         select buy_time from lg_house where id=#{param1}
     </select>

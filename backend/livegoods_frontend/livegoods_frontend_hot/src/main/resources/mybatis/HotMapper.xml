@@ -2,7 +2,7 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.itbaizhan.hot.mapper.HotMapper">
+<mapper namespace="com.amo.hot.mapper.HotMapper">
     <resultMap id="hotMap" type="Product">
         <id property="id" column="id"></id>
         <result property="title" column="title"></result>

@@ -35,7 +35,7 @@
         <appender-ref ref="RollingFile"/>
     </root>
 
-    <logger name="com.itbaizhan.*.mapper" level="DEBUG"></logger>
+    <logger name="com.amo.*.mapper" level="DEBUG"></logger>
 
     <!--日志异步到数据库 -->
     <!--     <appender name="DB" class="ch.qos.logback.classic.db.DBAppender">

@@ -2,7 +2,7 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.itbaizhan.order.mapper.OrderMapper">
+<mapper namespace="com.amo.order.mapper.OrderMapper">
 
     <resultMap id="orderMap" type="Order">
         <id column="id" property="id"></id>
