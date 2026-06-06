@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.itbaizhan</groupId>
+        <artifactId>livegoods_parent</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>livegoods_frontend</artifactId>
+    <packaging>pom</packaging>
+    <modules>
+        <module>livegoods_frontend_banner</module>
+        <module>livegoods_frontend_hot</module>
+        <module>livegoods_frontend_search</module>
+        <module>livegoods_frontend_details</module>
+        <module>livegoods_frontend_feedback</module>
+        <module>livegoods_frontend_login</module>
+        <module>livegoods_frontend_seckill</module>
+        <module>livegoods_frontend_order</module>
+    </modules>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+    <dependencies>
+        <!-- 使用mybatis操作mysql-->
+        <dependency>
+            <groupId>com.itbaizhan</groupId>
+            <artifactId>livegoods_commons_mysql</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+        <!-- 发布dubbo服务接口-->
+        <dependency>
+            <groupId>com.itbaizhan</groupId>
+            <artifactId>livegoods_commons_dubbo</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+        <!--注册到nacos注册中心-->
+        <dependency>
+            <groupId>com.itbaizhan</groupId>
+            <artifactId>livegoods_commons_nacos_discovery</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+        <!-- 当前项目是一个web项目-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+    </dependencies>
+</project>
