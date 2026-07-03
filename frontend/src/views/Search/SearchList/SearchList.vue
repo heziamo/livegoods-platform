@@ -38,8 +38,8 @@ export default {
             this.page = this.page+=1
             this.http(this.kw,this.curcity)
             .then(data=>{
-                this.searchListData = this.searchListData.concat(data.data.data)
-                this.hasMore = data.data.hasMore
+                this.searchListData = this.searchListData.concat(data.data.data.contents)
+                this.hasMore = data.data.data.hasMore
             })
         },
         http(keyword,city){
@@ -54,8 +54,8 @@ export default {
             // console.log(n,o)
             this.http(this.kw,this.curcity)
             .then(data=>{
-                this.searchListData = data.data.data
-                this.hasMore = data.data.hasMore
+                this.searchListData = data.data.data.contents
+                this.hasMore = data.data.data.hasMore
             })
         }
     },

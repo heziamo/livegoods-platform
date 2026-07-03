@@ -49,7 +49,7 @@ export default {
     .then(data=>{
       // console.log(data)
       if(data.data.status == 200){
-        this.swiperSlides = data.data.results;
+        this.swiperSlides = data.data.data;
       }else{
         alert('轮播图图片获取失败')
       }

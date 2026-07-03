@@ -33,9 +33,9 @@ export default {
         // console.log(data)
         if(data.status == 200){
 	    let now = new Date().getTime();
-	    let left = (data.data.time - now)/1000
+	    let left = (data.data.data - now)/1000
 	    if(left>0){
-               this.dtimer(data.data.time)
+               this.dtimer(data.data.data)
 	    }
         }
         else{

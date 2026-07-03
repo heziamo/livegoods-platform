@@ -27,8 +27,8 @@ export default {
         this.$api.getOrder({user:this.user})
         .then(data=>{
             // console.log(data)
-            this.orderData = data.data
-        })  
+            this.orderData = data.data.data
+        })
     },
 }
 </script>

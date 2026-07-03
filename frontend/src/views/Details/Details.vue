@@ -47,8 +47,8 @@ export default {
   },
   mounted() {
     this.$api.getDetails({id:this.$route.params.id}).then(data => {
-      this.swiperSlides = data.data.imgs;
-      this.detailsInfo = data.data;
+      this.swiperSlides = data.data.data.imgs;
+      this.detailsInfo = data.data.data;
     });
   },
   methods: {

@@ -36,15 +36,15 @@ export default {
             this.page +=1;
             this.http()
             .then(data=>{
-            this.commentData = this.commentData.concat(data.data.data)
+            this.commentData = this.commentData.concat(data.data.data.contents)
         }) 
         }
     },
     mounted() {
          this.http()
          .then(data=>{
-            this.commentData = data.data.data
-        }) 
+            this.commentData = data.data.data.contents
+        })
     },
 }
 </script>
